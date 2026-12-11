@@ -1121,6 +1121,7 @@
   },
   {
     "slug": "casa-alameda",
+    "galleryColumns": 6,
     "title": "Casa Alameda",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",

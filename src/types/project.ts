@@ -25,4 +25,6 @@ export interface Project {
   paragraphs?: string[];
   /** Office / creative-direction credit line, shown in the ficha técnica. */
   credits?: string;
+  /** Optional: number of columns in the project photo gallery on desktop (default 3; 6 = tiles at half size). */
+  galleryColumns?: number;
 }

@@ -9,5 +9,5 @@ export async function getProjectGalleryCanvas(
   const project = await getProjectBySlug(slug, locale);
   if (!project) return undefined;
   const sources = [project.image, ...(project.gallery ?? [])].filter((s): s is string => Boolean(s));
-  return buildPhotoCanvas(sources, project.title);
+  return buildPhotoCanvas(sources, project.title, project.galleryColumns ?? 3);
 }

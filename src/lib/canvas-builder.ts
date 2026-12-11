@@ -17,16 +17,16 @@ interface Rect {
   height: number;
 }
 
-function packDesktop(shapes: ("wide" | "tall" | "square")[]) {
+function packDesktop(shapes: ("wide" | "tall" | "square")[], cols = 3) {
   const UNIT_W = 328;
   const UNIT_H = 313;
   const GAP = 24;
-  const colHeights = [0, 0, 0];
+  const colHeights = Array.from({ length: cols }, () => 0);
   const positions: Rect[] = [];
 
   for (const shape of shapes) {
     if (shape === "wide") {
-      const pairs: [number, number][] = [[0, 1], [1, 2]];
+      const pairs: [number, number][] = Array.from({ length: cols - 1 }, (_, i) => [i, i + 1] as [number, number]);
       let best = pairs[0];
       let bestTop = Infinity;
       for (const [a, b] of pairs) {
@@ -56,16 +56,16 @@ function packDesktop(shapes: ("wide" | "tall" | "square")[]) {
     }
   }
 
-  const canvasWidth = 3 * UNIT_W + 2 * GAP;
+  const canvasWidth = cols * UNIT_W + (cols - 1) * GAP;
   const canvasHeight = positions.length ? Math.max(...colHeights) - GAP : 0;
   return { positions, canvasWidth, canvasHeight };
 }
 
-function packTablet(shapes: ("wide" | "tall" | "square")[]) {
+function packTablet(shapes: ("wide" | "tall" | "square")[], cols = 2) {
   const UNIT_W = 440;
   const UNIT_H = 380;
   const GAP = 24;
-  const colHeights = [0, 0];
+  const colHeights = Array.from({ length: cols }, () => 0);
   const positions: Rect[] = [];
 
   for (const shape of shapes) {
@@ -76,7 +76,7 @@ function packTablet(shapes: ("wide" | "tall" | "square")[]) {
     colHeights[col] = top + height + GAP;
   }
 
-  const canvasWidth = 2 * UNIT_W + GAP;
+  const canvasWidth = cols * UNIT_W + (cols - 1) * GAP;
   const canvasHeight = positions.length ? Math.max(...colHeights) - GAP : 0;
   return { positions, canvasWidth, canvasHeight };
 }
@@ -158,10 +158,10 @@ const PHOTO_CYCLE: ("wide" | "tall" | "square")[] = [
 ];
 
 /** A single project's own photo gallery canvas — no titles/links, fixed crop boxes. */
-export function buildPhotoCanvas(sources: string[], title: string): ProjectGalleryCanvasData {
+export function buildPhotoCanvas(sources: string[], title: string, desktopCols = 3): ProjectGalleryCanvasData {
   const shapes = sources.map((_, i) => PHOTO_CYCLE[i % PHOTO_CYCLE.length]);
-  const desktop = packDesktop(shapes);
-  const tablet = packTablet(shapes);
+  const desktop = packDesktop(shapes, desktopCols);
+  const tablet = packTablet(shapes, desktopCols > 3 ? 4 : 2);
   const mobile = packMobile(sources.length);
 
   const items: GalleryCanvasItem[] = sources.map((src, i) => ({
