@@ -14,7 +14,7 @@ export async function getHomeCanvas(locale: "pt" | "en" = "pt"): Promise<HomeCan
 
 export async function getArquiteturaCanvas(locale: "pt" | "en" = "pt"): Promise<HomeCanvasData> {
   const projects = await getProjectsBySection("arquitetura-interiores", locale);
-  return buildProjectCanvas(projects, locale === "en" ? "/en" : "");
+  return buildProjectCanvas(projects, locale === "en" ? "/en" : "", true);
 }
 
 export async function getCenografiaEventosCanvas(locale: "pt" | "en" = "pt"): Promise<HomeCanvasData> {

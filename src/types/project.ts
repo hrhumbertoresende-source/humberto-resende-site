@@ -6,6 +6,10 @@ export interface Project {
   category: string;
   section: ProjectSection;
   shape: "wide" | "tall" | "square";
+  /** Formato só na página da seção (home continua com `shape`). */
+  sectionShape?: "wide" | "tall" | "square";
+  /** Ordem só na página da seção. */
+  sectionOrder?: number;
   /** Local path to a project image, or omitted when no real photo is available yet. */
   image?: string;
   /** Additional gallery images for the project detail page. */

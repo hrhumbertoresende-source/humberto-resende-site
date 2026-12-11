@@ -782,6 +782,8 @@
   },
   {
     "slug": "loja-nissin",
+    "sectionShape": "tall",
+    "sectionOrder": 1,
     "title": "Nissin Store",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",
@@ -951,6 +953,8 @@
   },
   {
     "slug": "innocean-sao-paulo",
+    "sectionShape": "wide",
+    "sectionOrder": 2,
     "title": "Innocean São Paulo Agency",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",
@@ -1011,6 +1015,8 @@
   },
   {
     "slug": "casa-de-eventos-musiva",
+    "sectionShape": "square",
+    "sectionOrder": 4,
     "title": "MUSIVA Event House",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",
@@ -1063,6 +1069,8 @@
   },
   {
     "slug": "agencia-de-comunicacao-televideo",
+    "sectionShape": "square",
+    "sectionOrder": 6,
     "title": "TELEVIDEO Communications Agency",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",
@@ -1091,6 +1099,8 @@
   },
   {
     "slug": "canal-parque-linear-8-de-abril",
+    "sectionShape": "square",
+    "sectionOrder": 3,
     "title": "8 de Abril Linear Park Canal",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",
@@ -1121,7 +1131,9 @@
   },
   {
     "slug": "casa-alameda",
-    "galleryColumns": 6,
+    "sectionShape": "wide",
+    "sectionOrder": 5,
+    "galleryColumns": 5,
     "title": "Casa Alameda",
     "category": "Architecture & Interiors",
     "section": "arquitetura-interiores",

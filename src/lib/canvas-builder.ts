@@ -104,8 +104,14 @@ function toPct(rect: Rect, canvasW: number, canvasH: number) {
 }
 
 /** Home / category page canvas — one tile per project, with title overlay. */
-export function buildProjectCanvas(projects: Project[], basePath: string): HomeCanvasData {
-  const shapes = projects.map((p) => p.shape);
+export function buildProjectCanvas(projects: Project[], basePath: string, sectionLayout = false): HomeCanvasData {
+  if (sectionLayout) {
+    projects = projects
+      .map((p, i) => ({ p, i }))
+      .sort((a, b) => (a.p.sectionOrder ?? 1000 + a.i) - (b.p.sectionOrder ?? 1000 + b.i))
+      .map(({ p }) => p);
+  }
+  const shapes = projects.map((p) => (sectionLayout ? p.sectionShape ?? p.shape : p.shape));
   const desktop = packDesktop(shapes);
   const tablet = packTablet(shapes);
   const mobile = packMobile(projects.length);
