@@ -1,18 +1,5 @@
 [
   {
-    "slug": "netflix-tudum",
-    "title": "Netflix Tudum",
-    "category": "Cenografia & Eventos",
-    "section": "cenografia-eventos",
-    "shape": "square",
-    "real": true,
-    "location": "São Paulo, Brasil",
-    "year": "2023",
-    "description": "Na tm1, oito sub-cenografias — de Bridgerton a Stranger Things — para um evento mundial de fãs transmitido ao vivo do Ibirapuera.",
-    "program": "Evento mundial de fãs com oito subcenografias temáticas inspiradas em produções da Netflix.",
-    "tagline": "O universo das séries transformado em oito experiências cenográficas."
-  },
-  {
     "slug": "google-guides",
     "title": "Google Guides",
     "category": "Cenografia & Eventos",
@@ -190,13 +177,13 @@
     ],
     "real": true,
     "location": "Morro da Urca, Pão de Açúcar, Rio de Janeiro, RJ",
-    "description": "Lançamento do novo Galaxy A5 com decoração minimalista e elementos pontuais que expressam inovação, levando as cores da marca a um dos cartões-postais mais famosos do Brasil. Projeto pela Casa Caucaia, sob direção criativa de Renato Kubliokwski.",
+    "description": "Projeto pela Casa Caucaia, com Humberto Resende como arquiteto de cenografia, do conceito ao projeto e à construção. Uma noite de festa no alto do Morro da Urca para lançar o Samsung Galaxy A5.",
     "program": "Lançamento de produto e experiência de marca em espaço emblemático do Rio de Janeiro.",
     "tagline": "Inovação em cena com o Rio como cenário.",
     "credits": "Casa Caucaia; direção criativa de Renato Kubliokwski.",
     "paragraphs": [
-      "O lançamento do novo Samsung Galaxy A5 foi realizado no Morro da Urca, no complexo do Pão de Açúcar, no Rio de Janeiro. A proposta adotou uma decoração minimalista, com elementos pontuais capazes de expressar os conceitos de inovação associados ao produto.",
-      "As cores da marca foram incorporadas ao espaço sem competir com a paisagem e com a importância do local escolhido. A cenografia estabeleceu um diálogo entre tecnologia, identidade de marca e um dos cartões-postais mais reconhecidos do Brasil."
+      "Uma noite de festa no alto do Morro da Urca para lançar o Samsung Galaxy A5. A cenografia foi pensada para não competir com o protagonista do lugar: a vista do Rio à noite.",
+      "Elementos leves e pontuais, nas cores da marca, emolduram a paisagem e guiam os convidados pelo espaço, das áreas de convivência à pista, para que a cidade iluminada vire parte da experiência."
     ],
     "year": "2015"
   },
@@ -215,18 +202,25 @@
       "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/6.jpg",
       "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/7.jpg",
       "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/8.jpg",
-      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/9.jpg"
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/9.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/10.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/11.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/12.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/13.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/14.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/15.jpg"
     ],
     "real": true,
     "location": "Hotel Fasano, Rio de Janeiro, RJ",
     "program": "Lounge de lançamento e experiência de marca.",
     "tagline": "Um lounge imersivo onde tecnologia, luz e movimento se encontram.",
     "paragraphs": [
-      "Para o lançamento do Samsung Galaxy A, Humberto Resende participou da criação e concepção do lounge, desenvolvendo uma experiência espacial alinhada ao caráter inovador e contemporâneo da linha de smartphones. A proposta cenográfica explorou uma atmosfera imersiva, marcada pelo uso predominante do azul, pela iluminação cênica e por uma composição visual inspirada em tecnologia, movimento e conectividade.",
-      "O espaço foi estruturado a partir de linhas luminosas, elementos geométricos, superfícies reflexivas e volumes escultóricos, criando diferentes enquadramentos para a apresentação da marca e do produto. A presença de uma bailarina integrada à cenografia reforçou a relação entre tecnologia, corpo e movimento, transformando o lounge em uma experiência sensorial e performática para os convidados."
+      "No rooftop do Hotel Fasano, um lounge mergulhado em azul recebeu o lançamento do Samsung Galaxy A. Linhas de luz no teto e no piso, superfícies espelhadas e volumes facetados criam um clima de noite tecnológica.",
+      "Uma bailarina dentro da letra \"A\" transforma a marca em espetáculo, e a piscina vira palco, com esferas flutuantes e o logo projetado na água."
     ],
-    "year": "2015",
-    "credits": "Casa Caucaia; direção criativa de Renato Kubliokwski."
+    "year": "2014",
+    "credits": "Casa Caucaia; direção criativa de Renato Kubliokwski.",
+    "description": "Projeto pela Casa Caucaia, com Humberto Resende como arquiteto de cenografia, do conceito ao projeto e à construção. No rooftop do Hotel Fasano, um lounge mergulhado em azul para o lançamento do Samsung Galaxy A."
   },
   {
     "slug": "estande-facebook",

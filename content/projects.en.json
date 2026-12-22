@@ -1,18 +1,5 @@
 [
   {
-    "slug": "netflix-tudum",
-    "title": "Netflix Tudum",
-    "category": "Scenography & Events",
-    "section": "cenografia-eventos",
-    "shape": "square",
-    "real": true,
-    "location": "São Paulo, Brazil",
-    "year": "2023",
-    "description": "At tm1, eight sub-sets — from Bridgerton to Stranger Things — for a global fan event broadcast live from Ibirapuera.",
-    "program": "A global fan event featuring eight themed sub-sets inspired by Netflix productions.",
-    "tagline": "The universe of series turned into eight scenographic experiences."
-  },
-  {
     "slug": "google-guides",
     "title": "Google Guides",
     "category": "Scenography & Events",
@@ -190,13 +177,13 @@
     ],
     "real": true,
     "location": "Morro da Urca, Pão de Açúcar, Rio de Janeiro, RJ",
-    "description": "Launch of the new Galaxy A5 with minimalist decor and targeted elements expressing innovation, bringing the brand's colors to one of Brazil's most famous landmarks. Project by Casa Caucaia, under the creative direction of Renato Kubliokwski.",
+    "description": "Project by Casa Caucaia, with Humberto Resende as set design architect, from concept to design and construction. A party night on top of Morro da Urca to launch the Samsung Galaxy A5.",
     "program": "Product launch and brand experience in an iconic Rio de Janeiro landmark.",
     "tagline": "Innovation on stage with Rio as the backdrop.",
     "credits": "Casa Caucaia; creative direction by Renato Kubliokwski.",
     "paragraphs": [
-      "The launch of the new Samsung Galaxy A5 took place at Morro da Urca, part of the Sugarloaf Mountain complex, in Rio de Janeiro. The proposal adopted minimalist decor, with targeted elements able to express the innovation concepts tied to the product.",
-      "The brand's colors were incorporated into the space without competing with the landscape or the importance of the chosen venue. The set design created a dialogue between technology, brand identity, and one of Brazil's most recognized landmarks."
+      "A party night on top of Morro da Urca to launch the Samsung Galaxy A5. The set design was planned not to compete with the star of the place: the view of Rio at night.",
+      "Light, punctual elements in the brand's colors frame the landscape and guide guests through the space, from the lounges to the dance floor, so the lit-up city becomes part of the experience."
     ],
     "year": "2015"
   },
@@ -215,18 +202,25 @@
       "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/6.jpg",
       "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/7.jpg",
       "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/8.jpg",
-      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/9.jpg"
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/9.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/10.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/11.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/12.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/13.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/14.jpg",
+      "/images/humberto/trabalhos/lancamento-samsung-galaxy-a/15.jpg"
     ],
     "real": true,
     "location": "Hotel Fasano, Rio de Janeiro, RJ",
     "program": "Launch lounge and brand experience.",
     "tagline": "An immersive lounge where technology, light, and movement meet.",
     "paragraphs": [
-      "For the launch of the Samsung Galaxy A, Humberto Resende took part in creating and designing the lounge, developing a spatial experience aligned with the innovative, contemporary character of the smartphone line. The set design explored an immersive atmosphere, marked by a predominant use of blue, dramatic lighting, and a visual composition inspired by technology, movement, and connectivity.",
-      "The space was built from luminous lines, geometric elements, reflective surfaces, and sculptural volumes, creating different framings for the brand and product presentation. A ballerina integrated into the set design reinforced the relationship between technology, the body, and movement, turning the lounge into a sensory, performative experience for guests."
+      "On the rooftop of Hotel Fasano, a lounge immersed in blue hosted the launch of the Samsung Galaxy A. Lines of light on the ceiling and floor, mirrored surfaces and faceted volumes create a high-tech night atmosphere.",
+      "A ballerina inside the letter \"A\" turns the brand into a show, and the pool becomes a stage, with floating spheres and the logo projected on the water."
     ],
-    "year": "2015",
-    "credits": "Casa Caucaia; creative direction by Renato Kubliokwski."
+    "year": "2014",
+    "credits": "Casa Caucaia; creative direction by Renato Kubliokwski.",
+    "description": "Project by Casa Caucaia, with Humberto Resende as set design architect, from concept to design and construction. On the rooftop of Hotel Fasano, a lounge immersed in blue for the launch of the Samsung Galaxy A."
   },
   {
     "slug": "estande-facebook",

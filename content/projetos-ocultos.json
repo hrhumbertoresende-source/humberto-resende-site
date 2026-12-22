@@ -1,0 +1,28 @@
+{
+  "pt": {
+    "slug": "netflix-tudum",
+    "title": "Netflix Tudum",
+    "category": "Cenografia & Eventos",
+    "section": "cenografia-eventos",
+    "shape": "square",
+    "real": true,
+    "location": "São Paulo, Brasil",
+    "year": "2023",
+    "description": "Na tm1, oito sub-cenografias — de Bridgerton a Stranger Things — para um evento mundial de fãs transmitido ao vivo do Ibirapuera.",
+    "program": "Evento mundial de fãs com oito subcenografias temáticas inspiradas em produções da Netflix.",
+    "tagline": "O universo das séries transformado em oito experiências cenográficas."
+  },
+  "en": {
+    "slug": "netflix-tudum",
+    "title": "Netflix Tudum",
+    "category": "Scenography & Events",
+    "section": "cenografia-eventos",
+    "shape": "square",
+    "real": true,
+    "location": "São Paulo, Brazil",
+    "year": "2023",
+    "description": "At tm1, eight sub-sets — from Bridgerton to Stranger Things — for a global fan event broadcast live from Ibirapuera.",
+    "program": "A global fan event featuring eight themed sub-sets inspired by Netflix productions.",
+    "tagline": "The universe of series turned into eight scenographic experiences."
+  }
+}
